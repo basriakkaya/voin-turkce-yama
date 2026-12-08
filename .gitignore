@@ -1,0 +1,9 @@
+*.zip
+*.log
+*.pdb
+target/
+__pycache__/
+oo2core*.dll
+.DS_Store
+Thumbs.db
+tools/repak/

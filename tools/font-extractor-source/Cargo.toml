@@ -1,0 +1,17 @@
+[package]
+name = "voin-font-extract"
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+description = "Version-locked local font reader for the VOIN Turkish patch"
+
+[dependencies]
+lztans = "=0.1.1"
+sha2 = "=0.10.9"
+
+[profile.release]
+opt-level = "s"
+strip = true
+lto = true
+codegen-units = 1
+panic = "abort"

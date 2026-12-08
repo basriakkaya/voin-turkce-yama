@@ -1,0 +1,17 @@
+VOIN TÜRKÇE YAMA — v1.0.0
+Desteklenen oyun: VOIN 0.5.0.61 (Steam build 26765445), Windows x64
+
+1. VOIN'i kapat. İndirdiğin ZIP'in tamamını bir klasöre çıkar.
+2. Steam > Kütüphane > VOIN'e sağ tık > Yönet > Yerel dosyalara göz at.
+3. Yama klasöründeki Kur.cmd dosyasını aç. Steam'in gösterdiği VOIN klasörünü seç.
+4. Kurulum tamamlanınca oyunu aç. Dil olarak İngilizce / Birleşik Krallık bayrağını seç.
+   Bayrak aynı kalır; metinler Türkçe olur.
+
+KALDIRMA: Oyunu kapat. Kaldir.cmd dosyasını aç ve aynı VOIN klasörünü seç.
+
+Orijinal oyun paketleri ve karakter kayıtları değiştirilmez.
+Farklı oyun sürümünde kurulum doğrulama hatası verirse işlemi zorlamayın.
+Yama resmî değildir. ZIP indirildikten sonra kurulum internet gerektirmez.
+
+İndirme, görüntüler ve yardım:
+https://github.com/basriakkaya/voin-turkce-yama
